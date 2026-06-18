@@ -1,154 +1,212 @@
 [
   {
-    "ref": "The software should be used on a laptop computer",
+    "ref": "The professor explained the theory",
     "answer": 0,
-    "expl": "Benar secara struktur: \"S+V, and S+V\" — kedua klausa lengkap dan dihubungkan FANBOYS \"and\" dengan koma yang tepat.",
-    "flagged": true,
-    "flagNote": "Isi kalimat agak berputar/redundan secara makna (\"this computer is a laptop\"), tapi soal Structure TOEFL menilai gramatikal bukan logika isi. Sebaiknya dikonfirmasi ke pengajar."
-  },
-  {
-    "ref": "They are trying to sell their house",
-    "answer": 1,
-    "expl": "Salah. Dua klausa lengkap (\"they are trying...\" dan \"it has been...\") hanya dihubungkan koma tanpa FANBOYS — comma splice. Seharusnya: \"...their house, and it has been in the market...\"",
+    "expl": "Benar. Pola 'S+V, FANBOYS S+V' terpenuhi sempurna: dua klausa independen lengkap dihubungkan koma + FANBOYS 'and'.",
     "flagged": false
   },
   {
-    "ref": "So the quality of the print was not good",
+    "ref": "He packed his bags but he missed",
     "answer": 1,
-    "expl": "Salah. FANBOYS \"so\" harus berada DI ANTARA dua klausa (S+V, so S+V), bukan di awal kalimat. Seharusnya: \"The quality of the print was not good, so I changed the typewriter ribbon.\"",
+    "expl": "Salah. Koma hilang sebelum FANBOYS 'but' yang menggabungkan dua klausa independen. Seharusnya: 'He packed his bags, but he missed the flight.'",
     "flagged": false
   },
   {
-    "ref": "The lifeguard will warn you about the riptides",
+    "ref": "The exam was difficult, the students",
+    "answer": 1,
+    "expl": "Salah. Dua klausa lengkap hanya dihubungkan koma tanpa FANBOYS — comma splice. Seharusnya tambahkan FANBOYS kontras, mis. 'but': '...difficult, but the students still performed well.'",
+    "flagged": false
+  },
+  {
+    "ref": "She spoke clearly, so the audience",
     "answer": 0,
-    "expl": "Benar. Pola \"S+V, FANBOYS S+V\" terpenuhi sempurna: dua klausa lengkap dihubungkan koma + \"or\".",
+    "expl": "Benar. Pola 'S+V, FANBOYS S+V': dua klausa independen dihubungkan koma + 'so' (FANBOYS yang menyatakan akibat).",
     "flagged": false
   },
   {
-    "ref": "Since the bank closes in less than an hour",
+    "ref": "The results showed improvement, yet",
     "answer": 0,
-    "expl": "Benar. Pola \"Connector S+V, S+V\": \"Since\" memimpin anak kalimat, diikuti koma, lalu klausa utama — sesuai aturan.",
+    "expl": "Benar. Pola 'S+V, FANBOYS S+V' dengan 'yet' menyatakan kontras yang mengejutkan. Koma sudah tepat sebelum FANBOYS.",
     "flagged": false
   },
   {
-    "ref": "Their backgrounds are thoroughly investigated",
-    "answer": 1,
-    "expl": "Salah. Anak kalimat setelah \"before\" tidak punya subjek (\"before are admitted...\"). Seharusnya: \"...before they are admitted to the organization.\"",
-    "flagged": false
-  },
-  {
-    "ref": "The citizens are becoming more and more incensed",
+    "ref": "After the meeting ended, the participants",
     "answer": 0,
-    "expl": "Benar. Pola \"S+V Connector S+V\": klausa utama lebih dulu, lalu \"whenever\" + anak kalimat, tanpa koma — sesuai aturan karena connector tidak memimpin kalimat.",
+    "expl": "Benar. Pola 'Connector S+V, S+V': anak kalimat waktu 'After the meeting ended' memimpin di depan, diikuti koma yang tepat, lalu klausa utama yang lengkap.",
     "flagged": false
   },
   {
-    "ref": "The ground had been prepared",
+    "ref": "The engine was shut down because",
     "answer": 1,
-    "expl": "Salah. Dua klausa lengkap hanya dihubungkan koma tanpa FANBOYS — comma splice. Seharusnya tambahkan \"and\": \"...had been prepared, and the seedlings were carefully planted.\"",
+    "expl": "Salah. Anak kalimat setelah 'because' tidak memiliki subjek ('because ran out of fuel'). Seharusnya: '...because it ran out of fuel.'",
     "flagged": false
   },
   {
-    "ref": "The commandant left strict orders about the passes",
-    "answer": 1,
-    "expl": "Salah. Comma splice — dua klausa lengkap hanya dihubungkan koma. Seharusnya: \"...about the passes, but several soldiers left the post anyway.\"",
-    "flagged": false
-  },
-  {
-    "ref": "No one is admitted to the academy",
-    "answer": 1,
-    "expl": "Salah. Anak kalimat setelah \"unless\" tidak punya verb (\"he or she the education requirements\"). Seharusnya ada verb, mis. \"...unless he or she meets the education requirements.\"",
-    "flagged": false
-  },
-  {
-    "ref": "While most students turned the assignment in on time",
+    "ref": "While the doctor was examining",
     "answer": 0,
-    "expl": "Benar. Pola \"Connector S+V, S+V\": \"While\" memimpin anak kalimat, diikuti koma, lalu klausa utama — sesuai aturan.",
+    "expl": "Benar. Pola 'Connector S+V, S+V': 'While' memimpin anak kalimat waktu, diikuti koma, lalu klausa utama yang lengkap.",
     "flagged": false
   },
   {
-    "ref": "I will take you wherever need to go",
+    "ref": "Because she worked overtime, so she",
     "answer": 1,
-    "expl": "Salah. Anak kalimat setelah \"wherever\" tidak punya subjek (\"wherever need to go\"). Seharusnya: \"...wherever you need to go...\"",
+    "expl": "Salah. Double connector: 'because' dan 'so' tidak boleh digunakan bersamaan dalam satu kalimat. Seharusnya salah satu: 'Because she worked overtime, she earned extra pay.' atau 'She worked overtime, so she earned extra pay.'",
     "flagged": false
   },
   {
-    "ref": "The engine performed well during the test",
+    "ref": "The construction will continue until",
+    "answer": 0,
+    "expl": "Benar. Pola 'S+V Connector S+V': klausa utama lebih dulu, lalu 'until' + anak kalimat, tanpa koma karena connector berada di tengah kalimat.",
+    "flagged": false
+  },
+  {
+    "ref": "Although the weather was stormy",
+    "answer": 0,
+    "expl": "Benar. Pola 'Connector S+V, S+V': 'Although' memimpin anak kalimat kontras, diikuti koma, lalu klausa utama yang lengkap.",
+    "flagged": false
+  },
+  {
+    "ref": "If you practice regularly, you will",
+    "answer": 0,
+    "expl": "Benar. Pola 'Connector S+V, S+V': 'If' memimpin anak kalimat kondisi, diikuti koma, lalu klausa utama. Struktur dan koma sudah tepat.",
+    "flagged": false
+  },
+  {
+    "ref": "Unless the form is submitted on time",
+    "answer": 1,
+    "expl": "Salah. Klausa utama 'your application will rejected' tidak memiliki auxiliary 'be' untuk passive voice. Seharusnya: 'your application will be rejected.'",
+    "flagged": false
+  },
+  {
+    "ref": "Even though he apologized, but she",
+    "answer": 1,
+    "expl": "Salah. Double connector: 'even though' dan 'but' tidak boleh digunakan bersamaan dalam satu kalimat. Seharusnya: 'Even though he apologized, she did not forgive him.'",
+    "flagged": false
+  },
+  {
+    "ref": "Wherever she travels, she always",
+    "answer": 0,
+    "expl": "Benar. Pola 'Connector S+V, S+V': 'Wherever' (connector tempat) memimpin anak kalimat, diikuti koma, lalu klausa utama yang lengkap.",
+    "flagged": false
+  },
+  {
+    "ref": "The company launched the product",
     "answer": 2,
-    "expl": "Kesalahan di \"the designed\" — seharusnya kata benda \"the design\" (bukan bentuk verb/participle \"designed\") karena posisi ini menjadi subjek klausa kedua: \"...the design had a minor flaw.\"",
+    "expl": "Koma hilang sebelum FANBOYS 'but' yang menggabungkan dua klausa independen. Seharusnya: '...in January, but sales remained slow for months.'",
     "flagged": false
   },
   {
-    "ref": "The manager reviewed the reports, and submitted",
-    "answer": 1,
-    "expl": "Kesalahan pada koma sebelum \"and\". Ini bukan dua klausa independen, melainkan dua verb (\"reviewed...and submitted...\") dengan SATU subjek \"the manager\" (compound predicate) — tidak perlu koma. Seharusnya: \"The manager reviewed the reports and submitted them to the director.\"",
-    "flagged": false
-  },
-  {
-    "ref": "The experiment was a success but the team",
-    "answer": 1,
-    "expl": "Kesalahan: koma hilang sebelum FANBOYS \"but\". Pola \"S+V, FANBOYS S+V\" wajib pakai koma di depan FANBOYS. Seharusnya: \"The experiment was a success, but the team still needed more data.\"",
-    "flagged": false
-  },
-  {
-    "ref": "He finished the report then he emailed it",
+    "ref": "Either the principal or the teachers",
     "answer": 2,
-    "expl": "\"Then\" bukan FANBOYS dan tidak bisa menggabungkan dua klausa lengkap tanpa tanda baca yang tepat. Seharusnya pakai koma+and atau titik koma: \"He finished the report, and then he emailed it to the team.\"",
+    "expl": "Dengan pola 'either...or,' verb harus sesuai dengan subjek TERDEKAT. Subjek terdekat adalah 'the teachers' (jamak), maka seharusnya 'are,' bukan 'is.'",
     "flagged": false
   },
   {
-    "ref": "We can start the conference now that",
-    "answer": 3,
-    "expl": "Setelah connector \"now that\" dibutuhkan klausa lengkap dengan verb berkala (finite verb), tapi \"the participants arriving\" hanya participle tanpa auxiliary. Seharusnya: \"...now that all the participants are arriving\" atau \"have arrived\".",
-    "flagged": false
-  },
-  {
-    "ref": "As soon as the final whistle blew",
-    "answer": 1,
-    "expl": "Pola \"Connector S+V, S+V\": koma wajib setelah anak kalimat \"the final whistle blew\" sebelum klausa utama. Koma tersebut hilang di kalimat ini. Seharusnya: \"As soon as the final whistle blew, the crowd erupted in celebration.\"",
-    "flagged": false
-  },
-  {
-    "ref": "Many species are endangered ,because",
-    "answer": 1,
-    "expl": "Pola \"S+V Connector S+V\" (klausa utama lebih dulu) TIDAK memakai koma sebelum connector, tapi di kalimat ini ada koma sebelum \"because\" yang seharusnya dihapus. Seharusnya: \"Many species are endangered because their natural habitats are being destroyed rapidly.\"",
-    "flagged": false
-  },
-  {
-    "ref": "Since the evidence was inconclusive, so the judge",
-    "answer": 3,
-    "expl": "Double connector: \"Since\" dan \"so\" dipakai bersamaan padahal cukup satu. Seharusnya salah satu saja, mis.: \"Since the evidence was inconclusive, the judge couldn't make a final decision.\"",
-    "flagged": false
-  },
-  {
-    "ref": "The research was complex",
-    "answer": 0,
-    "expl": "Butuh FANBOYS yang menyatakan kontras (\"but\") sekaligus subjek untuk klausa kedua (\"it\" = the research). \"But it\" memenuhi keduanya: \"...complex, but it was ultimately successful.\" Pilihan lain kehilangan subjek atau konektor kontrasnya.",
-    "flagged": false
-  },
-  {
-    "ref": "While the chef was preparing the main course",
-    "answer": 0,
-    "expl": "Setelah anak kalimat \"While the chef was preparing...\" + koma, dibutuhkan klausa utama yang lengkap (S+V). Hanya \"the appetizers were served by the waiter\" yang merupakan klausa lengkap (S=the appetizers, V=were served); pilihan lain berupa frasa gerund yang tidak gramatikal sebagai klausa utama.",
-    "flagged": false
-  },
-  {
-    "ref": "Plants require sunlight because",
+    "ref": "Neither the coaches nor the captain",
     "answer": 2,
-    "expl": "Setelah connector \"because\" dibutuhkan klausa lengkap yang menjelaskan sebab secara logis. \"They produce their own food\" (S=they, V=produce) lengkap dan menjelaskan alasan tumbuhan butuh sinar matahari (untuk fotosintesis). \"Producing food through photosynthesis\" tidak punya subjek/verb berkala; \"is producing their own food\" tidak punya subjek.",
-    "flagged": true,
-    "flagNote": "\"Food production is vital\" juga berupa klausa lengkap secara gramatikal — perlu konfirmasi pengajar opsi mana yang dimaksud sebagai kunci resmi."
-  },
-  {
-    "ref": "The team celebrated",
-    "answer": 3,
-    "expl": "Hubungan sebab-akibat: menang (sebab) lalu merayakan (akibat). \"Because\" tepat menghubungkan akibat lebih dulu lalu sebabnya. \"So\" akan membalik logika; \"Later\"/\"And\" tidak menyatakan sebab.",
+    "expl": "Dengan pola 'neither...nor,' verb harus sesuai dengan subjek TERDEKAT. Subjek terdekat adalah 'the captain' (tunggal), maka seharusnya 'was,' bukan 'were.'",
     "flagged": false
   },
   {
-    "ref": "you finish your homework, you cannot watch television",
-    "answer": 0,
-    "expl": "\"Unless\" (=\"if not\") pas secara makna kondisional: jika TIDAK selesai mengerjakan PR, tidak boleh menonton TV. \"While\"/\"Whereas\" menyatakan kontras/waktu, bukan kondisi; \"Because\" menyatakan sebab, bukan syarat.",
+    "ref": "The engineer designed the bridge",
+    "answer": 1,
+    "expl": "Koma sebelum 'and' tidak diperlukan: 'reviewed' berbagi subjek yang sama 'The engineer' (compound predicate, bukan dua klausa independen). Seharusnya: 'The engineer designed the bridge and reviewed the specifications.'",
+    "flagged": false
+  },
+  {
+    "ref": "Because the deadline was approaching",
+    "answer": 2,
+    "expl": "Double connector: 'because' di awal kalimat dan 'so' di tengah tidak boleh dipakai bersamaan. Seharusnya salah satu: 'Because the deadline was approaching, the team worked through the night.'",
+    "flagged": false
+  },
+  {
+    "ref": "When the ceremony concluded the guests",
+    "answer": 1,
+    "expl": "Koma wajib dipasang setelah anak kalimat waktu 'When the ceremony concluded' sebelum klausa utama. Seharusnya: 'When the ceremony concluded, the guests were invited to the reception.'",
+    "flagged": false
+  },
+  {
+    "ref": "The patient recovered quickly, because",
+    "answer": 1,
+    "expl": "Pola 'S+V because S+V' (klausa utama lebih dulu) tidak membutuhkan koma sebelum 'because.' Koma setelah 'quickly' harus dihapus. Seharusnya: 'The patient recovered quickly because the doctor prescribed the correct medication.'",
+    "flagged": false
+  },
+  {
+    "ref": "The construction was halted because",
+    "answer": 2,
+    "expl": "Connector 'because' harus diikuti klausa lengkap (S+V), bukan frasa benda 'the heavy rain.' Seharusnya pakai 'because of' (preposisi): '...was halted because of the heavy rain.'",
+    "flagged": false
+  },
+  {
+    "ref": "Although the exam was difficult, but",
+    "answer": 2,
+    "expl": "Double connector: 'although' dan 'but' tidak boleh digunakan bersamaan dalam satu kalimat. Seharusnya: 'Although the exam was difficult, all students passed.'",
+    "flagged": false
+  },
+  {
+    "ref": "Unless you don't bring your ID",
+    "answer": 1,
+    "expl": "'Unless' sudah bermakna 'if not,' sehingga 'don't' menambah negasi ganda yang membalik makna kalimat. Seharusnya tanpa 'don't': 'Unless you bring your ID, you cannot enter the building.'",
+    "flagged": false
+  },
+  {
+    "ref": "The project was suspended because",
+    "answer": 1,
+    "expl": "Connector 'because' harus diikuti klausa lengkap (S+V), bukan frasa benda 'the lack of funding.' Seharusnya pakai 'because of': '...was suspended because of the lack of funding.'",
+    "flagged": false
+  },
+  {
+    "ref": "If you arrive early you will get",
+    "answer": 1,
+    "expl": "Koma wajib dipasang setelah anak kalimat kondisi 'If you arrive early' sebelum klausa utama. Seharusnya: 'If you arrive early, you will get a better seat.'",
+    "flagged": false
+  },
+  {
+    "ref": "He wanted to take a break",
+    "answer": 1,
+    "expl": "'But' (FANBOYS kontras) tepat: klausa pertama ingin istirahat, klausa kedua masih ada 3 jam kerja — berlawanan. 'So' menyatakan akibat; 'And' sekadar menambahkan; 'For' menyatakan alasan yang tidak logis di konteks ini.",
+    "flagged": false
+  },
+  {
+    "ref": "The team worked hard all season",
+    "answer": 2,
+    "expl": "'Yet' (FANBOYS kontras-mengejutkan) tepat: bekerja keras NAMUN gagal menang — ironi. 'And' sekadar menambahkan; 'So' akan membalik logika (seolah gagal karena bekerja keras); 'For' tidak tepat secara makna.",
+    "flagged": false
+  },
+  {
+    "ref": "The library closes at 9 PM, so",
+    "answer": 1,
+    "expl": "Setelah FANBOYS 'so' harus ada klausa lengkap (S+V). 'You must finish your work now' (S=you, V=must finish) adalah satu-satunya klausa lengkap. Pilihan lain tidak memiliki subjek atau berbentuk frasa gerund/infinitif.",
+    "flagged": false
+  },
+  {
+    "ref": "the presentation began, the audience",
+    "answer": 2,
+    "expl": "'Before' menyatakan urutan waktu yang logis: penonton sudah duduk SEBELUM presentasi dimulai. 'While' menyatakan keserempakan; 'Because' menyatakan sebab; 'Unless' menyatakan kondisi negatif — ketiganya tidak tepat secara makna.",
+    "flagged": false
+  },
+  {
+    "ref": "She kept practicing the piano",
+    "answer": 2,
+    "expl": "'Until' menyatakan batas waktu: terus berlatih SAMPAI bisa bermain sempurna. 'When' menyatakan saat serentak; 'Although' menyatakan kontras; 'Wherever' menyatakan tempat — ketiganya tidak sesuai makna.",
+    "flagged": false
+  },
+  {
+    "ref": "The investor pulled out of the deal",
+    "answer": 2,
+    "expl": "'Because' menyatakan sebab yang tepat: investor mundur KARENA risiko terlalu tinggi. 'Although' menyatakan kontras; 'While' menyatakan keserempakan; 'Unless' menyatakan kondisi negatif.",
+    "flagged": false
+  },
+  {
+    "ref": "the medicine is taken regularly",
+    "answer": 1,
+    "expl": "'If' menyatakan kondisi: JIKA obat diminum teratur, pasien akan cepat sembuh. 'Because' menyatakan sebab (logika berbeda); 'Although' menyatakan kontras; 'Before' menyatakan urutan waktu.",
+    "flagged": false
+  },
+  {
+    "ref": "she lacked formal training, her",
+    "answer": 2,
+    "expl": "'Even though' menyatakan kontras kuat: meski kurang pelatihan formal, penampilannya luar biasa. 'Because' akan bermakna sebaliknya (kinerja baik karena kurang pelatihan — tidak logis); 'If' menyatakan kondisi; 'Unless' menyatakan kondisi negatif.",
     "flagged": false
   }
 ]

@@ -107,9 +107,9 @@
       <h1>Evaluasi Coordinate &amp; Adverb Connectors</h1>
       <p class="sub">Uji pemahamanmu • Computer Based Test</p>
       <div class="stats">
-        <div class="stat"><b>25</b><span>Total Soal</span></div>
+        <div class="stat"><b>35</b><span>Total Soal</span></div>
         <div class="stat"><b>3</b><span>Skill Diuji</span></div>
-        <div class="stat"><b>25'</b><span>Durasi</span></div>
+        <div class="stat"><b>35'</b><span>Durasi</span></div>
       </div>
       <p style="color:var(--muted)">Tes ini menguji pemahamanmu menggunakan <em>coordinate connectors</em> (FANBOYS) serta <em>adverb connectors</em> waktu, sebab, kontras, dan kondisi dengan tepat dalam kalimat. Belum siap? Pelajari materinya dulu beserta latihan interaktif.</p>
       <label for="nama">Nama Peserta</label>
@@ -188,327 +188,461 @@ const QUESTIONS = [
   {
     "section": "A",
     "type": "ci",
-    "text": "The software should be used on a laptop computer, and this computer is a laptop",
+    "text": "The professor explained the theory, and the students took notes carefully.",
     "options": [
       "Correct",
       "Incorrect"
     ],
     "answer": 0,
-    "expl": "Benar secara struktur: \"S+V, and S+V\" — kedua klausa lengkap dan dihubungkan FANBOYS \"and\" dengan koma yang tepat.",
-    "flagged": true
-  },
-  {
-    "section": "A",
-    "type": "ci",
-    "text": "They are trying to sell their house, it has been in the market for two months",
-    "options": [
-      "Correct",
-      "Incorrect"
-    ],
-    "answer": 1,
-    "expl": "Salah. Dua klausa lengkap (\"they are trying...\" dan \"it has been...\") hanya dihubungkan koma tanpa FANBOYS — comma splice. Seharusnya: \"...their house, and it has been in the market...\"",
+    "expl": "Benar. Pola 'S+V, FANBOYS S+V' terpenuhi sempurna: dua klausa independen lengkap dihubungkan koma + FANBOYS 'and'.",
     "flagged": false
   },
   {
     "section": "A",
     "type": "ci",
-    "text": "So the quality of the print was not good, I changed the typewriter ribbon",
+    "text": "He packed his bags but he missed the flight.",
     "options": [
       "Correct",
       "Incorrect"
     ],
     "answer": 1,
-    "expl": "Salah. FANBOYS \"so\" harus berada DI ANTARA dua klausa (S+V, so S+V), bukan di awal kalimat. Seharusnya: \"The quality of the print was not good, so I changed the typewriter ribbon.\"",
+    "expl": "Salah. Koma hilang sebelum FANBOYS 'but' yang menggabungkan dua klausa independen. Seharusnya: 'He packed his bags, but he missed the flight.'",
     "flagged": false
   },
   {
     "section": "A",
     "type": "ci",
-    "text": "The lifeguard will warn you about the riptides, or she may require you to get out of the water",
+    "text": "The exam was difficult, the students still performed well.",
+    "options": [
+      "Correct",
+      "Incorrect"
+    ],
+    "answer": 1,
+    "expl": "Salah. Dua klausa lengkap hanya dihubungkan koma tanpa FANBOYS — comma splice. Seharusnya tambahkan FANBOYS kontras, mis. 'but': '...difficult, but the students still performed well.'",
+    "flagged": false
+  },
+  {
+    "section": "A",
+    "type": "ci",
+    "text": "She spoke clearly, so the audience understood her message.",
     "options": [
       "Correct",
       "Incorrect"
     ],
     "answer": 0,
-    "expl": "Benar. Pola \"S+V, FANBOYS S+V\" terpenuhi sempurna: dua klausa lengkap dihubungkan koma + \"or\".",
+    "expl": "Benar. Pola 'S+V, FANBOYS S+V': dua klausa independen dihubungkan koma + 'so' (FANBOYS yang menyatakan akibat).",
     "flagged": false
   },
   {
     "section": "A",
     "type": "ci",
-    "text": "Since the bank closes in less than an hour, the deposits need to be tallied immediately",
+    "text": "The results showed improvement, yet the project was canceled.",
     "options": [
       "Correct",
       "Incorrect"
     ],
     "answer": 0,
-    "expl": "Benar. Pola \"Connector S+V, S+V\": \"Since\" memimpin anak kalimat, diikuti koma, lalu klausa utama — sesuai aturan.",
+    "expl": "Benar. Pola 'S+V, FANBOYS S+V' dengan 'yet' menyatakan kontras yang mengejutkan. Koma sudah tepat sebelum FANBOYS.",
     "flagged": false
   },
   {
     "section": "A",
     "type": "ci",
-    "text": "Their backgrounds are thoroughly investigated before are admitted to the organization",
-    "options": [
-      "Correct",
-      "Incorrect"
-    ],
-    "answer": 1,
-    "expl": "Salah. Anak kalimat setelah \"before\" tidak punya subjek (\"before are admitted...\"). Seharusnya: \"...before they are admitted to the organization.\"",
-    "flagged": false
-  },
-  {
-    "section": "A",
-    "type": "ci",
-    "text": "The citizens are becoming more and more incensed about traffic accidents whenever the accidents occur at the intersection",
+    "text": "After the meeting ended, the participants went to lunch.",
     "options": [
       "Correct",
       "Incorrect"
     ],
     "answer": 0,
-    "expl": "Benar. Pola \"S+V Connector S+V\": klausa utama lebih dulu, lalu \"whenever\" + anak kalimat, tanpa koma — sesuai aturan karena connector tidak memimpin kalimat.",
+    "expl": "Benar. Pola 'Connector S+V, S+V': anak kalimat waktu 'After the meeting ended' memimpin di depan, diikuti koma yang tepat, lalu klausa utama yang lengkap.",
     "flagged": false
   },
   {
     "section": "A",
     "type": "ci",
-    "text": "The ground had been prepared, the seedlings were carefully planted",
+    "text": "The engine was shut down because ran out of fuel.",
     "options": [
       "Correct",
       "Incorrect"
     ],
     "answer": 1,
-    "expl": "Salah. Dua klausa lengkap hanya dihubungkan koma tanpa FANBOYS — comma splice. Seharusnya tambahkan \"and\": \"...had been prepared, and the seedlings were carefully planted.\"",
+    "expl": "Salah. Anak kalimat setelah 'because' tidak memiliki subjek ('because ran out of fuel'). Seharusnya: '...because it ran out of fuel.'",
     "flagged": false
   },
   {
     "section": "A",
     "type": "ci",
-    "text": "The commandant left strict orders about the passes, several soldiers left the post anyway",
-    "options": [
-      "Correct",
-      "Incorrect"
-    ],
-    "answer": 1,
-    "expl": "Salah. Comma splice — dua klausa lengkap hanya dihubungkan koma. Seharusnya: \"...about the passes, but several soldiers left the post anyway.\"",
-    "flagged": false
-  },
-  {
-    "section": "A",
-    "type": "ci",
-    "text": "No one is admitted to the academy unless he or she the education requirements",
-    "options": [
-      "Correct",
-      "Incorrect"
-    ],
-    "answer": 1,
-    "expl": "Salah. Anak kalimat setelah \"unless\" tidak punya verb (\"he or she the education requirements\"). Seharusnya ada verb, mis. \"...unless he or she meets the education requirements.\"",
-    "flagged": false
-  },
-  {
-    "section": "A",
-    "type": "ci",
-    "text": "While most students turned the assignment in on time, a few asked for an extension",
+    "text": "While the doctor was examining the patient, a nurse took his blood pressure.",
     "options": [
       "Correct",
       "Incorrect"
     ],
     "answer": 0,
-    "expl": "Benar. Pola \"Connector S+V, S+V\": \"While\" memimpin anak kalimat, diikuti koma, lalu klausa utama — sesuai aturan.",
+    "expl": "Benar. Pola 'Connector S+V, S+V': 'While' memimpin anak kalimat waktu, diikuti koma, lalu klausa utama yang lengkap.",
     "flagged": false
   },
   {
     "section": "A",
     "type": "ci",
-    "text": "I will take you wherever need to go to complete the registration procedures",
+    "text": "Because she worked overtime, so she earned extra pay.",
     "options": [
       "Correct",
       "Incorrect"
     ],
     "answer": 1,
-    "expl": "Salah. Anak kalimat setelah \"wherever\" tidak punya subjek (\"wherever need to go\"). Seharusnya: \"...wherever you need to go...\"",
+    "expl": "Salah. Double connector: 'because' dan 'so' tidak boleh digunakan bersamaan dalam satu kalimat. Seharusnya salah satu: 'Because she worked overtime, she earned extra pay.' atau 'She worked overtime, so she earned extra pay.'",
+    "flagged": false
+  },
+  {
+    "section": "A",
+    "type": "ci",
+    "text": "The construction will continue until the bridge is completed.",
+    "options": [
+      "Correct",
+      "Incorrect"
+    ],
+    "answer": 0,
+    "expl": "Benar. Pola 'S+V Connector S+V': klausa utama lebih dulu, lalu 'until' + anak kalimat, tanpa koma karena connector berada di tengah kalimat.",
+    "flagged": false
+  },
+  {
+    "section": "A",
+    "type": "ci",
+    "text": "Although the weather was stormy, the ceremony continued as planned.",
+    "options": [
+      "Correct",
+      "Incorrect"
+    ],
+    "answer": 0,
+    "expl": "Benar. Pola 'Connector S+V, S+V': 'Although' memimpin anak kalimat kontras, diikuti koma, lalu klausa utama yang lengkap.",
+    "flagged": false
+  },
+  {
+    "section": "A",
+    "type": "ci",
+    "text": "If you practice regularly, you will improve your skills.",
+    "options": [
+      "Correct",
+      "Incorrect"
+    ],
+    "answer": 0,
+    "expl": "Benar. Pola 'Connector S+V, S+V': 'If' memimpin anak kalimat kondisi, diikuti koma, lalu klausa utama. Struktur dan koma sudah tepat.",
+    "flagged": false
+  },
+  {
+    "section": "A",
+    "type": "ci",
+    "text": "Unless the form is submitted on time, your application will rejected.",
+    "options": [
+      "Correct",
+      "Incorrect"
+    ],
+    "answer": 1,
+    "expl": "Salah. Klausa utama 'your application will rejected' tidak memiliki auxiliary 'be' untuk passive voice. Seharusnya: 'your application will be rejected.'",
+    "flagged": false
+  },
+  {
+    "section": "A",
+    "type": "ci",
+    "text": "Even though he apologized, but she did not forgive him.",
+    "options": [
+      "Correct",
+      "Incorrect"
+    ],
+    "answer": 1,
+    "expl": "Salah. Double connector: 'even though' dan 'but' tidak boleh digunakan bersamaan dalam satu kalimat. Seharusnya: 'Even though he apologized, she did not forgive him.'",
+    "flagged": false
+  },
+  {
+    "section": "A",
+    "type": "ci",
+    "text": "Wherever she travels, she always brings her camera.",
+    "options": [
+      "Correct",
+      "Incorrect"
+    ],
+    "answer": 0,
+    "expl": "Benar. Pola 'Connector S+V, S+V': 'Wherever' (connector tempat) memimpin anak kalimat, diikuti koma, lalu klausa utama yang lengkap.",
     "flagged": false
   },
   {
     "section": "B",
     "type": "err",
-    "text": "The engine performed (A) well during(B) the test, the designed(C) had(D) a minor flaw",
+    "text": "The company launched(A) the product in January(B) but(C) sales remained(D) slow for months.",
     "options": [
-      "The engine performed",
-      "During",
-      "The designed",
-      "Had"
+      "launched",
+      "in January",
+      "but",
+      "remained"
     ],
     "answer": 2,
-    "expl": "Kesalahan di \"the designed\" — seharusnya kata benda \"the design\" (bukan bentuk verb/participle \"designed\") karena posisi ini menjadi subjek klausa kedua: \"...the design had a minor flaw.\"",
+    "expl": "Koma hilang sebelum FANBOYS 'but' yang menggabungkan dua klausa independen. Seharusnya: '...in January, but sales remained slow for months.'",
     "flagged": false
   },
   {
     "section": "B",
     "type": "err",
-    "text": "The manager reviewed(A) the reports, and(B) submitted(C) them(D) to the director",
+    "text": "Either the principal(A) or the teachers(B) is(C) expected(D) to sign the document.",
     "options": [
-      "The manager reviewed",
-      "And",
-      "Submitted",
-      "Them"
-    ],
-    "answer": 1,
-    "expl": "Kesalahan pada koma sebelum \"and\". Ini bukan dua klausa independen, melainkan dua verb (\"reviewed...and submitted...\") dengan SATU subjek \"the manager\" (compound predicate) — tidak perlu koma. Seharusnya: \"The manager reviewed the reports and submitted them to the director.\"",
-    "flagged": false
-  },
-  {
-    "section": "B",
-    "type": "err",
-    "text": "The experiment(A) was a success but(B) the team(C) still needed(D) more data",
-    "options": [
-      "The experiment",
-      "But",
-      "The team",
-      "Needed"
-    ],
-    "answer": 1,
-    "expl": "Kesalahan: koma hilang sebelum FANBOYS \"but\". Pola \"S+V, FANBOYS S+V\" wajib pakai koma di depan FANBOYS. Seharusnya: \"The experiment was a success, but the team still needed more data.\"",
-    "flagged": false
-  },
-  {
-    "section": "B",
-    "type": "err",
-    "text": "He finished(A) the report(B) then(C) he emailed it(D) to the team",
-    "options": [
-      "He finished",
-      "The report",
-      "Then",
-      "He emailed it"
+      "the principal",
+      "the teachers",
+      "is",
+      "expected"
     ],
     "answer": 2,
-    "expl": "\"Then\" bukan FANBOYS dan tidak bisa menggabungkan dua klausa lengkap tanpa tanda baca yang tepat. Seharusnya pakai koma+and atau titik koma: \"He finished the report, and then he emailed it to the team.\"",
+    "expl": "Dengan pola 'either...or,' verb harus sesuai dengan subjek TERDEKAT. Subjek terdekat adalah 'the teachers' (jamak), maka seharusnya 'are,' bukan 'is.'",
     "flagged": false
   },
   {
     "section": "B",
     "type": "err",
-    "text": "We can start(A) the conference now that(B) all(C) the participants arriving(D)",
+    "text": "Neither the coaches(A) nor the captain(B) were(C) satisfied(D) with the result.",
     "options": [
-      "We can start",
-      "now that",
-      "all",
-      "the participants arriving"
+      "the coaches",
+      "the captain",
+      "were",
+      "satisfied"
     ],
-    "answer": 3,
-    "expl": "Setelah connector \"now that\" dibutuhkan klausa lengkap dengan verb berkala (finite verb), tapi \"the participants arriving\" hanya participle tanpa auxiliary. Seharusnya: \"...now that all the participants are arriving\" atau \"have arrived\".",
+    "answer": 2,
+    "expl": "Dengan pola 'neither...nor,' verb harus sesuai dengan subjek TERDEKAT. Subjek terdekat adalah 'the captain' (tunggal), maka seharusnya 'was,' bukan 'were.'",
     "flagged": false
   },
   {
     "section": "B",
     "type": "err",
-    "text": "As soon as(A) the final whistle blew(B) the crowd erupted(C) in celebration(D)",
+    "text": "The engineer designed(A) the bridge, and(B) reviewed(C) the specifications(D) multiple times.",
     "options": [
-      "As soon as",
-      "Blew",
-      "Erupted",
-      "Celebration"
+      "designed",
+      "and",
+      "reviewed",
+      "specifications"
     ],
     "answer": 1,
-    "expl": "Pola \"Connector S+V, S+V\": koma wajib setelah anak kalimat \"the final whistle blew\" sebelum klausa utama. Koma tersebut hilang di kalimat ini. Seharusnya: \"As soon as the final whistle blew, the crowd erupted in celebration.\"",
+    "expl": "Koma sebelum 'and' tidak diperlukan: 'reviewed' berbagi subjek yang sama 'The engineer' (compound predicate, bukan dua klausa independen). Seharusnya: 'The engineer designed the bridge and reviewed the specifications.'",
     "flagged": false
   },
   {
     "section": "B",
     "type": "err",
-    "text": "Many species are endangered(A) ,because(B) their natural habitats are being destroyed(C) rapidly(D)",
+    "text": "Because(A) the deadline was approaching,(B) so(C) the team(D) worked through the night.",
     "options": [
-      "Endangered",
       "Because",
-      "are being destroyed",
-      "rapidly"
+      "approaching,",
+      "so",
+      "the team"
     ],
-    "answer": 1,
-    "expl": "Pola \"S+V Connector S+V\" (klausa utama lebih dulu) TIDAK memakai koma sebelum connector, tapi di kalimat ini ada koma sebelum \"because\" yang seharusnya dihapus. Seharusnya: \"Many species are endangered because their natural habitats are being destroyed rapidly.\"",
+    "answer": 2,
+    "expl": "Double connector: 'because' di awal kalimat dan 'so' di tengah tidak boleh dipakai bersamaan. Seharusnya salah satu: 'Because the deadline was approaching, the team worked through the night.'",
     "flagged": false
   },
   {
     "section": "B",
     "type": "err",
-    "text": "Since(A) the evidence was(B) inconclusive,(C) so the judge couldn’t(D) make a final decision",
+    "text": "When(A) the ceremony concluded(B) the guests(C) were invited(D) to the reception.",
     "options": [
-      "Since",
-      "Was",
-      "inconclusive,",
-      "couldn’t"
+      "When",
+      "concluded",
+      "the guests",
+      "were invited"
     ],
-    "answer": 3,
-    "expl": "Double connector: \"Since\" dan \"so\" dipakai bersamaan padahal cukup satu. Seharusnya salah satu saja, mis.: \"Since the evidence was inconclusive, the judge couldn't make a final decision.\"",
+    "answer": 1,
+    "expl": "Koma wajib dipasang setelah anak kalimat waktu 'When the ceremony concluded' sebelum klausa utama. Seharusnya: 'When the ceremony concluded, the guests were invited to the reception.'",
     "flagged": false
   },
   {
-    "section": "C",
-    "type": "mcq",
-    "text": "The research was complex, … … was ultimately successful",
+    "section": "B",
+    "type": "err",
+    "text": "The patient recovered(A) quickly,(B) because(C) the doctor(D) prescribed the correct medication.",
     "options": [
-      "But it",
-      "And",
-      "It",
-      "But"
+      "recovered",
+      "quickly,",
+      "because",
+      "the doctor"
     ],
-    "answer": 0,
-    "expl": "Butuh FANBOYS yang menyatakan kontras (\"but\") sekaligus subjek untuk klausa kedua (\"it\" = the research). \"But it\" memenuhi keduanya: \"...complex, but it was ultimately successful.\" Pilihan lain kehilangan subjek atau konektor kontrasnya.",
+    "answer": 1,
+    "expl": "Pola 'S+V because S+V' (klausa utama lebih dulu) tidak membutuhkan koma sebelum 'because.' Koma setelah 'quickly' harus dihapus. Seharusnya: 'The patient recovered quickly because the doctor prescribed the correct medication.'",
     "flagged": false
   },
   {
-    "section": "C",
-    "type": "mcq",
-    "text": "While the chef was preparing the main course,           .",
+    "section": "B",
+    "type": "err",
+    "text": "The construction(A) was halted(B) because(C) the heavy(D) rain.",
     "options": [
-      "the appetizers were served by the waiter",
-      "serving the appetizers the waiter",
-      "the waiter serving the appetizers",
-      "the appetizers serving"
-    ],
-    "answer": 0,
-    "expl": "Setelah anak kalimat \"While the chef was preparing...\" + koma, dibutuhkan klausa utama yang lengkap (S+V). Hanya \"the appetizers were served by the waiter\" yang merupakan klausa lengkap (S=the appetizers, V=were served); pilihan lain berupa frasa gerund yang tidak gramatikal sebagai klausa utama.",
-    "flagged": false
-  },
-  {
-    "section": "C",
-    "type": "mcq",
-    "text": "Plants require sunlight because           .",
-    "options": [
-      "producing food through photosynthesis",
-      "food production is vital",
-      "they produce their own food",
-      "is producing their own food"
+      "The construction",
+      "was halted",
+      "because",
+      "the heavy"
     ],
     "answer": 2,
-    "expl": "Setelah connector \"because\" dibutuhkan klausa lengkap yang menjelaskan sebab secara logis. \"They produce their own food\" (S=they, V=produce) lengkap dan menjelaskan alasan tumbuhan butuh sinar matahari (untuk fotosintesis). \"Producing food through photosynthesis\" tidak punya subjek/verb berkala; \"is producing their own food\" tidak punya subjek.",
-    "flagged": true
-  },
-  {
-    "section": "C",
-    "type": "mcq",
-    "text": "The team celebrated ____ they won the championship",
-    "options": [
-      "So",
-      "Later",
-      "And",
-      "Because"
-    ],
-    "answer": 3,
-    "expl": "Hubungan sebab-akibat: menang (sebab) lalu merayakan (akibat). \"Because\" tepat menghubungkan akibat lebih dulu lalu sebabnya. \"So\" akan membalik logika; \"Later\"/\"And\" tidak menyatakan sebab.",
+    "expl": "Connector 'because' harus diikuti klausa lengkap (S+V), bukan frasa benda 'the heavy rain.' Seharusnya pakai 'because of' (preposisi): '...was halted because of the heavy rain.'",
     "flagged": false
   },
   {
-    "section": "C",
-    "type": "mcq",
-    "text": "_______ you finish your homework, you cannot watch television.",
+    "section": "B",
+    "type": "err",
+    "text": "Although(A) the exam was difficult,(B) but(C) all(D) students passed.",
+    "options": [
+      "Although",
+      "was difficult,",
+      "but",
+      "all"
+    ],
+    "answer": 2,
+    "expl": "Double connector: 'although' dan 'but' tidak boleh digunakan bersamaan dalam satu kalimat. Seharusnya: 'Although the exam was difficult, all students passed.'",
+    "flagged": false
+  },
+  {
+    "section": "B",
+    "type": "err",
+    "text": "Unless(A) you don't(B) bring(C) your ID(D), you cannot enter the building.",
     "options": [
       "Unless",
-      "While",
-      "Whereas",
-      "Because"
+      "you don't",
+      "bring",
+      "your ID"
     ],
-    "answer": 0,
-    "expl": "\"Unless\" (=\"if not\") pas secara makna kondisional: jika TIDAK selesai mengerjakan PR, tidak boleh menonton TV. \"While\"/\"Whereas\" menyatakan kontras/waktu, bukan kondisi; \"Because\" menyatakan sebab, bukan syarat.",
+    "answer": 1,
+    "expl": "'Unless' sudah bermakna 'if not,' sehingga 'don't' menambah negasi ganda yang membalik makna kalimat. Seharusnya tanpa 'don't': 'Unless you bring your ID, you cannot enter the building.'",
+    "flagged": false
+  },
+  {
+    "section": "B",
+    "type": "err",
+    "text": "The project was suspended(A) because(B) the lack(C) of funding(D).",
+    "options": [
+      "was suspended",
+      "because",
+      "the lack",
+      "of funding"
+    ],
+    "answer": 1,
+    "expl": "Connector 'because' harus diikuti klausa lengkap (S+V), bukan frasa benda 'the lack of funding.' Seharusnya pakai 'because of': '...was suspended because of the lack of funding.'",
+    "flagged": false
+  },
+  {
+    "section": "B",
+    "type": "err",
+    "text": "If you arrive(A) early(B) you will(C) get(D) a better seat.",
+    "options": [
+      "you arrive",
+      "early",
+      "you will",
+      "get"
+    ],
+    "answer": 1,
+    "expl": "Koma wajib dipasang setelah anak kalimat kondisi 'If you arrive early' sebelum klausa utama. Seharusnya: 'If you arrive early, you will get a better seat.'",
+    "flagged": false
+  },
+  {
+    "section": "C",
+    "type": "mcq",
+    "text": "He wanted to take a break, _______ he still had three more hours of work to complete.",
+    "options": [
+      "So",
+      "But",
+      "And",
+      "For"
+    ],
+    "answer": 1,
+    "expl": "'But' (FANBOYS kontras) tepat: klausa pertama ingin istirahat, klausa kedua masih ada 3 jam kerja — berlawanan. 'So' menyatakan akibat; 'And' sekadar menambahkan; 'For' menyatakan alasan yang tidak logis di konteks ini.",
+    "flagged": false
+  },
+  {
+    "section": "C",
+    "type": "mcq",
+    "text": "The team worked hard all season, _______ they failed to win the championship.",
+    "options": [
+      "And",
+      "So",
+      "Yet",
+      "For"
+    ],
+    "answer": 2,
+    "expl": "'Yet' (FANBOYS kontras-mengejutkan) tepat: bekerja keras NAMUN gagal menang — ironi. 'And' sekadar menambahkan; 'So' akan membalik logika (seolah gagal karena bekerja keras); 'For' tidak tepat secara makna.",
+    "flagged": false
+  },
+  {
+    "section": "C",
+    "type": "mcq",
+    "text": "The library closes at 9 PM, so _______.",
+    "options": [
+      "must finish your work now",
+      "you must finish your work now",
+      "finishing your work now",
+      "to finish your work now"
+    ],
+    "answer": 1,
+    "expl": "Setelah FANBOYS 'so' harus ada klausa lengkap (S+V). 'You must finish your work now' (S=you, V=must finish) adalah satu-satunya klausa lengkap. Pilihan lain tidak memiliki subjek atau berbentuk frasa gerund/infinitif.",
+    "flagged": false
+  },
+  {
+    "section": "C",
+    "type": "mcq",
+    "text": "_______ the presentation began, the audience settled into their seats.",
+    "options": [
+      "While",
+      "Because",
+      "Before",
+      "Unless"
+    ],
+    "answer": 2,
+    "expl": "'Before' menyatakan urutan waktu yang logis: penonton sudah duduk SEBELUM presentasi dimulai. 'While' menyatakan keserempakan; 'Because' menyatakan sebab; 'Unless' menyatakan kondisi negatif — ketiganya tidak tepat secara makna.",
+    "flagged": false
+  },
+  {
+    "section": "C",
+    "type": "mcq",
+    "text": "She kept practicing the piano _______ she could play the piece perfectly.",
+    "options": [
+      "when",
+      "although",
+      "until",
+      "wherever"
+    ],
+    "answer": 2,
+    "expl": "'Until' menyatakan batas waktu: terus berlatih SAMPAI bisa bermain sempurna. 'When' menyatakan saat serentak; 'Although' menyatakan kontras; 'Wherever' menyatakan tempat — ketiganya tidak sesuai makna.",
+    "flagged": false
+  },
+  {
+    "section": "C",
+    "type": "mcq",
+    "text": "The investor pulled out of the deal _______ the risk was too high.",
+    "options": [
+      "although",
+      "while",
+      "because",
+      "unless"
+    ],
+    "answer": 2,
+    "expl": "'Because' menyatakan sebab yang tepat: investor mundur KARENA risiko terlalu tinggi. 'Although' menyatakan kontras; 'While' menyatakan keserempakan; 'Unless' menyatakan kondisi negatif.",
+    "flagged": false
+  },
+  {
+    "section": "C",
+    "type": "mcq",
+    "text": "_______ the medicine is taken regularly, the patient will recover quickly.",
+    "options": [
+      "Because",
+      "If",
+      "Although",
+      "Before"
+    ],
+    "answer": 1,
+    "expl": "'If' menyatakan kondisi: JIKA obat diminum teratur, pasien akan cepat sembuh. 'Because' menyatakan sebab (logika berbeda); 'Although' menyatakan kontras; 'Before' menyatakan urutan waktu.",
+    "flagged": false
+  },
+  {
+    "section": "C",
+    "type": "mcq",
+    "text": "_______ she lacked formal training, her performance was outstanding.",
+    "options": [
+      "Because",
+      "If",
+      "Even though",
+      "Unless"
+    ],
+    "answer": 2,
+    "expl": "'Even though' menyatakan kontras kuat: meski kurang pelatihan formal, penampilannya luar biasa. 'Because' akan bermakna sebaliknya (kinerja baik karena kurang pelatihan — tidak logis); 'If' menyatakan kondisi; 'Unless' menyatakan kondisi negatif.",
     "flagged": false
   }
 ];
@@ -518,7 +652,7 @@ const SECTION_NAMES = {"A": "Bagian A — Correct/Incorrect", "B": "Bagian B —
 /* ====================== STATE ====================== */
 let answers = new Array(QUESTIONS.length).fill(null);
 let current = 0;
-let timeLeft = 1500;
+let timeLeft = 2100;
 let timerId = null;
 let pesertaName = "";
 
@@ -543,7 +677,7 @@ function startTest(){
   pesertaName = name;
   answers = new Array(QUESTIONS.length).fill(null);
   current = 0;
-  timeLeft = 1500;
+  timeLeft = 2100;
   document.getElementById("peserta-label").textContent = "👤 " + pesertaName;
   show("screen-test");
   renderQuestion();

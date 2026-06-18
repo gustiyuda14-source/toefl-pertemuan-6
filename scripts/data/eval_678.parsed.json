@@ -2,12 +2,12 @@
   "skills": [
     {
       "number": null,
-      "title": "EVALUATION FOR SKILL 6,7, AND 8",
+      "title": "EVALUATION FOR SKILL 6, 7, AND 8",
       "theory": [],
       "exercises": [
         {
           "type": "ci",
-          "text": "The software should be used on a laptop computer, and this computer is a laptop",
+          "text": "The professor explained the theory, and the students took notes carefully.",
           "options": [
             "Correct",
             "Incorrect"
@@ -15,7 +15,7 @@
         },
         {
           "type": "ci",
-          "text": "They are trying to sell their house, it has been in the market for two months",
+          "text": "He packed his bags but he missed the flight.",
           "options": [
             "Correct",
             "Incorrect"
@@ -23,7 +23,7 @@
         },
         {
           "type": "ci",
-          "text": "So the quality of the print was not good, I changed the typewriter ribbon",
+          "text": "The exam was difficult, the students still performed well.",
           "options": [
             "Correct",
             "Incorrect"
@@ -31,7 +31,7 @@
         },
         {
           "type": "ci",
-          "text": "The lifeguard will warn you about the riptides, or she may require you to get out of the water",
+          "text": "She spoke clearly, so the audience understood her message.",
           "options": [
             "Correct",
             "Incorrect"
@@ -39,7 +39,7 @@
         },
         {
           "type": "ci",
-          "text": "Since the bank closes in less than an hour, the deposits need to be tallied immediately",
+          "text": "The results showed improvement, yet the project was canceled.",
           "options": [
             "Correct",
             "Incorrect"
@@ -47,7 +47,7 @@
         },
         {
           "type": "ci",
-          "text": "Their backgrounds are thoroughly investigated before are admitted to the organization",
+          "text": "After the meeting ended, the participants went to lunch.",
           "options": [
             "Correct",
             "Incorrect"
@@ -55,7 +55,7 @@
         },
         {
           "type": "ci",
-          "text": "The citizens are becoming more and more incensed about traffic accidents whenever the accidents occur at the intersection",
+          "text": "The engine was shut down because ran out of fuel.",
           "options": [
             "Correct",
             "Incorrect"
@@ -63,7 +63,7 @@
         },
         {
           "type": "ci",
-          "text": "The ground had been prepared, the seedlings were carefully planted",
+          "text": "While the doctor was examining the patient, a nurse took his blood pressure.",
           "options": [
             "Correct",
             "Incorrect"
@@ -71,7 +71,7 @@
         },
         {
           "type": "ci",
-          "text": "The commandant left strict orders about the passes, several soldiers left the post anyway",
+          "text": "Because she worked overtime, so she earned extra pay.",
           "options": [
             "Correct",
             "Incorrect"
@@ -79,7 +79,7 @@
         },
         {
           "type": "ci",
-          "text": "No one is admitted to the academy unless he or she the education requirements",
+          "text": "The construction will continue until the bridge is completed.",
           "options": [
             "Correct",
             "Incorrect"
@@ -87,7 +87,7 @@
         },
         {
           "type": "ci",
-          "text": "While most students turned the assignment in on time, a few asked for an extension",
+          "text": "Although the weather was stormy, the ceremony continued as planned.",
           "options": [
             "Correct",
             "Incorrect"
@@ -95,7 +95,31 @@
         },
         {
           "type": "ci",
-          "text": "I will take you wherever need to go to complete the registration procedures",
+          "text": "If you practice regularly, you will improve your skills.",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ]
+        },
+        {
+          "type": "ci",
+          "text": "Unless the form is submitted on time, your application will rejected.",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ]
+        },
+        {
+          "type": "ci",
+          "text": "Even though he apologized, but she did not forgive him.",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ]
+        },
+        {
+          "type": "ci",
+          "text": "Wherever she travels, she always brings her camera.",
           "options": [
             "Correct",
             "Incorrect"
@@ -103,132 +127,202 @@
         },
         {
           "type": "err",
-          "text": "The engine performed (A) well during(B) the test, the designed(C) had(D) a minor flaw",
+          "text": "The company launched(A) the product in January(B) but(C) sales remained(D) slow for months.",
           "options": [
-            "The engine performed",
-            "During",
-            "The designed",
-            "Had"
+            "launched",
+            "in January",
+            "but",
+            "remained"
           ]
         },
         {
           "type": "err",
-          "text": "The manager reviewed(A) the reports, and(B) submitted(C) them(D) to the director",
+          "text": "Either the principal(A) or the teachers(B) is(C) expected(D) to sign the document.",
           "options": [
-            "The manager reviewed",
-            "And",
-            "Submitted",
-            "Them"
+            "the principal",
+            "the teachers",
+            "is",
+            "expected"
           ]
         },
         {
           "type": "err",
-          "text": "The experiment(A) was a success but(B) the team(C) still needed(D) more data",
+          "text": "Neither the coaches(A) nor the captain(B) were(C) satisfied(D) with the result.",
           "options": [
-            "The experiment",
-            "But",
-            "The team",
-            "Needed"
+            "the coaches",
+            "the captain",
+            "were",
+            "satisfied"
           ]
         },
         {
           "type": "err",
-          "text": "He finished(A) the report(B) then(C) he emailed it(D) to the team",
+          "text": "The engineer designed(A) the bridge, and(B) reviewed(C) the specifications(D) multiple times.",
           "options": [
-            "He finished",
-            "The report",
-            "Then",
-            "He emailed it"
+            "designed",
+            "and",
+            "reviewed",
+            "specifications"
           ]
         },
         {
           "type": "err",
-          "text": "We can start(A) the conference now that(B) all(C) the participants arriving(D)",
+          "text": "Because(A) the deadline was approaching,(B) so(C) the team(D) worked through the night.",
           "options": [
-            "We can start",
-            "now that",
-            "all",
-            "the participants arriving"
-          ]
-        },
-        {
-          "type": "err",
-          "text": "As soon as(A) the final whistle blew(B) the crowd erupted(C) in celebration(D)",
-          "options": [
-            "As soon as",
-            "Blew",
-            "Erupted",
-            "Celebration"
-          ]
-        },
-        {
-          "type": "err",
-          "text": "Many species are endangered(A) ,because(B) their natural habitats are being destroyed(C) rapidly(D)",
-          "options": [
-            "Endangered",
             "Because",
-            "are being destroyed",
-            "rapidly"
+            "approaching,",
+            "so",
+            "the team"
           ]
         },
         {
           "type": "err",
-          "text": "Since(A) the evidence was(B) inconclusive,(C) so the judge couldn’t(D) make a final decision",
+          "text": "When(A) the ceremony concluded(B) the guests(C) were invited(D) to the reception.",
           "options": [
-            "Since",
-            "Was",
-            "inconclusive,",
-            "couldn’t"
+            "When",
+            "concluded",
+            "the guests",
+            "were invited"
           ]
         },
         {
-          "type": "mcq",
-          "text": "The research was complex, … … was ultimately successful",
+          "type": "err",
+          "text": "The patient recovered(A) quickly,(B) because(C) the doctor(D) prescribed the correct medication.",
           "options": [
-            "But it",
-            "And",
-            "It",
-            "But"
+            "recovered",
+            "quickly,",
+            "because",
+            "the doctor"
           ]
         },
         {
-          "type": "mcq",
-          "text": "While the chef was preparing the main course,           .",
+          "type": "err",
+          "text": "The construction(A) was halted(B) because(C) the heavy(D) rain.",
           "options": [
-            "the appetizers were served by the waiter",
-            "serving the appetizers the waiter",
-            "the waiter serving the appetizers",
-            "the appetizers serving"
+            "The construction",
+            "was halted",
+            "because",
+            "the heavy"
           ]
         },
         {
-          "type": "mcq",
-          "text": "Plants require sunlight because           .",
+          "type": "err",
+          "text": "Although(A) the exam was difficult,(B) but(C) all(D) students passed.",
           "options": [
-            "producing food through photosynthesis",
-            "food production is vital",
-            "they produce their own food",
-            "is producing their own food"
+            "Although",
+            "was difficult,",
+            "but",
+            "all"
           ]
         },
         {
-          "type": "mcq",
-          "text": "The team celebrated ____ they won the championship",
-          "options": [
-            "So",
-            "Later",
-            "And",
-            "Because"
-          ]
-        },
-        {
-          "type": "mcq",
-          "text": "_______ you finish your homework, you cannot watch television.",
+          "type": "err",
+          "text": "Unless(A) you don't(B) bring(C) your ID(D), you cannot enter the building.",
           "options": [
             "Unless",
+            "you don't",
+            "bring",
+            "your ID"
+          ]
+        },
+        {
+          "type": "err",
+          "text": "The project was suspended(A) because(B) the lack(C) of funding(D).",
+          "options": [
+            "was suspended",
+            "because",
+            "the lack",
+            "of funding"
+          ]
+        },
+        {
+          "type": "err",
+          "text": "If you arrive(A) early(B) you will(C) get(D) a better seat.",
+          "options": [
+            "you arrive",
+            "early",
+            "you will",
+            "get"
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "He wanted to take a break, _______ he still had three more hours of work to complete.",
+          "options": [
+            "So",
+            "But",
+            "And",
+            "For"
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "The team worked hard all season, _______ they failed to win the championship.",
+          "options": [
+            "And",
+            "So",
+            "Yet",
+            "For"
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "The library closes at 9 PM, so _______.",
+          "options": [
+            "must finish your work now",
+            "you must finish your work now",
+            "finishing your work now",
+            "to finish your work now"
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "_______ the presentation began, the audience settled into their seats.",
+          "options": [
             "While",
-            "Whereas",
-            "Because"
+            "Because",
+            "Before",
+            "Unless"
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "She kept practicing the piano _______ she could play the piece perfectly.",
+          "options": [
+            "when",
+            "although",
+            "until",
+            "wherever"
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "The investor pulled out of the deal _______ the risk was too high.",
+          "options": [
+            "although",
+            "while",
+            "because",
+            "unless"
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "_______ the medicine is taken regularly, the patient will recover quickly.",
+          "options": [
+            "Because",
+            "If",
+            "Although",
+            "Before"
+          ]
+        },
+        {
+          "type": "mcq",
+          "text": "_______ she lacked formal training, her performance was outstanding.",
+          "options": [
+            "Because",
+            "If",
+            "Even though",
+            "Unless"
           ]
         }
       ]
